@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Letter to My Friends</title>
+
+<style>
+
+body{
+    margin:0;
+    background:black;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    font-family:Arial;
+}
+
+#screen{
+    text-align:center;
+    color:white;
+}
+
+.envelope{
+    width:300px;
+    height:180px;
+    background:white;
+    margin:auto;
+    position:relative;
+    cursor:pointer;
+}
+
+.envelope:before{
+    content:"";
+    position:absolute;
+    left:0;
+    top:0;
+    width:0;
+    height:0;
+    border-left:150px solid transparent;
+    border-right:150px solid transparent;
+    border-top:90px solid #d0d0d0;
+}
+
+.click{
+    color:hotpink;
+    margin-top:30px;
+    font-size:25px;
+    font-weight:bold;
+}
+
+#letter{
+    display:none;
+    color:white;
+}
+
+h1{
+    color:deepskyblue;
+}
+
+p{
+    font-size:24px;
+    line-height:1.8;
+}
+
+.bottom{
+    color:deepskyblue;
+    margin-top:40px;
+    font-size:22px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="screen">
+
+<div id="envelope">
+
+<div class="envelope" onclick="openLetter()"></div>
+
+<div class="click">
+💌 Click the envelope to open 💌
+</div>
+
+</div>
+
+<div id="letter">
+
+<h1>💙 To My Amazing Friends 💙</h1>
+
+<p>
+Hi Friends,
+<br><br>
+
+Thank you for always
+making me smile
+and being there for me.
+<br><br>
+
+I'm grateful to have
+friends like you.
+<br><br>
+
+Let's make more
+great memories together!
+<br><br>
+
+— Prince 💙
+
+</p>
+
+<div class="bottom">
+💙────────────────────💙
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function openLetter(){
+
+document.getElementById("envelope").style.display="none";
+
+document.getElementById("letter").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>     
